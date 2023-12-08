@@ -21,3 +21,13 @@ Chevallier :
  - outil de search avancé 
  -  outil de gestion des chaines (centre intéret categ 1 etc etc) 
 - possibilité de choisir un ou plusieurs personnas / suivre les chaines d'une personne 
+
+
+Pages  : 
+- Home page 
+- Search 
+- Channel panager 
+- Settings 
+- - Video Page 
+- - Channel Page 
+- - Update One page 
